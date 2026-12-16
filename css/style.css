@@ -75,3 +75,10 @@ header, footer {
     margin-top: 24px;
     border-top: 1px solid #cbd5e1;
 }
+
+/* Descendant selector */
+nav a {
+    color: #1e40af;
+    font-weight: bold;
+    margin-right: 12px;
+}
