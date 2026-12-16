@@ -1,0 +1,77 @@
+/* Page base styles */
+body {
+    background-color: #f4f7fb;
+    color: #1f2937;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+}
+
+/* Headings */
+h1 {
+    color: #0f172a;
+}
+
+h2 {
+    color: #1d4ed8;
+}
+
+h3 {
+    color: #333333;
+}
+
+/* paragraphs */
+p {
+    color: #333333;
+}
+
+/* links */
+a {
+    color: #2563eb;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Header and footer */
+header, footer {
+    background-color: #ffffff;
+}
+
+/* Class selectors */
+.card {
+    background-color: #ffffff;
+    padding: 16px;
+    border-radius: 8px;
+    margin-bottom: 16px;
+}
+
+.highlight {
+    background-color: #fef08a;
+    padding: 2px 6px;
+    border-radius: 4px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #2563eb;
+    color: ffffff;
+    padding: 10px 16px;
+    border-radius: 6px;
+}
+
+/* ID selectors */
+#hero {
+    background-color: #dbeafe;
+    padding: 24px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+#main-footer {
+    text-align: center;
+    padding: 16px;
+    margin-top: 24px;
+    border-top: 1px solid #cbd5e1;
+}

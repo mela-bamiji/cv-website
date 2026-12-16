@@ -3,17 +3,21 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Three-page CV website for Mela Bamiji">
+    <meta name="author" content="Mela Bamiji"> 
     <title>Mela Bamiji | Aspiring Full-Stack Web Developer</title>
     <link rel="icon" href="images/favicon-16x16.png" sizes="16x16" type="image/png">
     <link rel="icon" href="images/favicon-32x32.png" sizes="32x32" type="image/png">
     <link rel="icon" href="images/android-chrome-192x192.png" sizes="192x192" type="image/png">
     <link rel="icon" href="images/android-chrome-512x512.png" sizes="512x512" type="image/png">
-    <link rel="icon" href="images/apple-touch-icon.png" type="image/png"> 
-
+    <link rel="icon" href="images/apple-touch-icon.png" type="image/png">
+    
+    <!-- Day 10: apply CSS styling -->
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
     <!-- header section -->
-    <header>
+    <header id="hero">
         <h1>Mela Bamiji</h1>
         <p><strong>Aspiring Full-Stack Web Developer</strong> | Abuja, Nigeria.</p>
 
@@ -33,23 +37,23 @@
     <!-- main body -->
     <main>
         <!-- brief bio section -->
-        <section id="about">
+        <section id="about" class="card">
             <h2>About Me</h2>
             <img src="images/profile-photo.jpg" width="220" height="220" alt="Portrait photo of Mela Bamiji">
-            <p>
+            <article>
                 I am an aspiring web developer with leadership experience as Project Lead of a corporate social responsibility (CSR) 
                 program at <strong>Basileia Innovative Solutions</strong>, where I taught AWS cloud computing concepts to public
                 secondary school students at Government Girls Secondary School (GGSS), Dutse, and Model Secondary School (MSS), Maitama.
-            </p>
-            <p>
+            </article>
+            <article>
                 Currently, I am completing structured training in semantic <em>HTML and web development</em> at 
                 <a href="https://www.tsacademyonline.com/software-development" rel="noopener noreferrer" target="_blank">TS Academy</a>
-                , seeking a junior developer role where my growing technical skills meet proven leadership and communication.
-            </p>
+                , seeking a <span class="highlight">junior web developer role</span> where my growing technical skills meet proven leadership and communication.
+            </article>
         </section>
 
         <!-- skills section -->
-        <section id="skills">
+        <section id="skills" class="card">
             <h2>Skills</h2>
             <ul>
                 <li>
@@ -73,7 +77,7 @@
         </section>
 
         <!-- personal goals section -->
-        <section id="goals">
+        <section id="goals" class="card">
             <h2>Career Goals</h2>
             <ol>
                 <li>Master semantic HTML5, responsive CSS, and modern JavaScript through hands-on projects at TS Academy.</li>
@@ -83,7 +87,7 @@
         </section>
 
         <!-- intro media -->
-        <section id="intro-media">
+        <section id="intro-media" class="card">
             <h2>Quick Introduction</h2>
             <p>Listen to a brief audio introduction below by me:</p>
             <audio controls>
@@ -96,7 +100,7 @@
     </main>
 
     <!-- footer -->
-    <footer>
+    <footer id="main-footer">
         <p>&copy; 2026 Mela Bamiji. All rights reserved.</p>
     </footer>
 
