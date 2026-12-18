@@ -1,18 +1,28 @@
 /* Page base styles */
 body {
-    background-color: #f4f7fb;
-    color: #1f2937;
-    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f7fb;  /* Hex: Dark text  */
+    color: #1a1a1a;             /* Hex: Light background */
+    font-family: "Poppins", sans-serif;
+    font-size: 1rem;
     line-height: 1.6;
 }
 
 /* Headings */
 h1 {
-    color: #0f172a;
+    color: rgb(23, 88, 123);
+    font-family: "Montserrat", sans-serif;
+    font-size: 2.25rem;
+    font-weight: 700;
+    letter-spacing: 0.03rem;
 }
 
 h2 {
-    color: #1d4ed8;
+    color: rgb(23, 88, 123);
+    font-family: "Montserrat", sans-serif;
+    font-size: 1.5rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.06rem;
 }
 
 h3 {
@@ -26,8 +36,7 @@ p {
 
 /* links */
 a {
-    color: #2563eb;
-    text-decoration: none;
+    color:hsl(38, 92%, 44%);
 }
 
 a:hover {
@@ -35,13 +44,35 @@ a:hover {
 }
 
 /* Header and footer */
-header, footer {
-    background-color: #ffffff;
+header {
+    background-color: white;
+    background-image: linear-gradient(rgba(15, 23, 42, 0.72), rgba(23, 88, 123, 0.78)), url("../images/hero-bg.jpeg");
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-align: center;
+}
+
+header h1 {
+    color: white; 
+}
+
+header p {
+    color: #f4f47b;
+}
+
+header ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+footer {
+    background-color: white;
 }
 
 /* Class selectors */
 .card {
-    background-color: #ffffff;
+    background-color: white;
     padding: 16px;
     border-radius: 8px;
     margin-bottom: 16px;
@@ -74,6 +105,26 @@ header, footer {
     padding: 16px;
     margin-top: 24px;
     border-top: 1px solid #cbd5e1;
+    background-color: rgb(23, 88, 183);
+    color: white;
+}
+
+#education-footer {
+    text-align: center;
+    padding: 16px;
+    margin-top: 24px;
+    border-top: 1px solid #cbd5e1;
+    background-color: rgb(23, 88, 183);
+    color: white;
+}
+
+#contact-footer {
+    text-align: center;
+    padding: 16px;
+    margin-top: 24px;
+    border-top: 1px solid #cbd5e1;
+    background-color: rgb(23, 88, 183);
+    color: white;
 }
 
 /* Descendant selector */
@@ -81,4 +132,13 @@ nav a {
     color: #1e40af;
     font-weight: bold;
     margin-right: 12px;
+}
+
+header a {
+    color: hsl(38, 92%, 65%);
+    font-weight: 600;
+}
+
+section {
+    background-color: white;
 }
