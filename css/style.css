@@ -1,3 +1,7 @@
+* {
+    box-sizing: border-box;
+}
+
 /* Page base styles */
 body {
     background-color: #f4f7fb;  /* Hex: Dark text  */
@@ -73,9 +77,10 @@ footer {
 /* Class selectors */
 .card {
     background-color: white;
-    padding: 16px;
+    padding: 20px;
+    border: 1px solid #d5dceb;
     border-radius: 8px;
-    margin-bottom: 16px;
+    margin-bottom: 24px;
 }
 
 .highlight {
@@ -139,6 +144,6 @@ header a {
     font-weight: 600;
 }
 
-section {
+/* section {
     background-color: white;
-}
+} */
